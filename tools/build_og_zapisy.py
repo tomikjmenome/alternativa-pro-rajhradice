@@ -19,6 +19,7 @@ OUT = "assets/img/og"
 ZASEDANI = [
     ("2026-11-04-ustavujici", "2026-11-04-ustavujici-zasedani", "Ustavující<br>zasedání", "Středa 4. 11. 2026"),
     ("2026-11-25-druhe", "2026-11-25-druhe-zasedani", "Druhé<br>zasedání", "Středa 25. 11. 2026"),
+    ("2026-12-16-treti", "2026-12-16-treti-zasedani", "Třetí<br>zasedání", "Středa 16. 12. 2026"),
 ]
 
 def b64(path, mime):
